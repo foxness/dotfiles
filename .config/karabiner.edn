@@ -184,6 +184,7 @@
         :open-krita { :key :!QWERy }
         :open-clipstudio { :key :!QWERu }
         :open-pureref { :key :!QWERi }
+        :open-obs { :key :!QWERj }
 
         :toggle-amphetamine { :key :!WERslash }
         :toggle-bartender { :key :!WERquote }
@@ -669,8 +670,9 @@
                 [:!TE3 :toggle-horo]
 
                 [:!TEq :open-krita]
-                [:!TEw :open-clipstudio]
+                [:!TEw :open-obs]
                 [:!TEe :open-pureref]
+                [:!TEr :open-clipstudio]
 
                 ;; --- Right Hand ---
 
