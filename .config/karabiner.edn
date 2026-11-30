@@ -651,15 +651,14 @@
                 [:!Ev :open-quick-note]
                 ;; [:!Eb :open-notes]
 
-                ;; --- Left Hand Extra ---
+                ;; --- Triangle + Shift ---
 
-                ;; triangle + shift
                 [:!SE1 :open-bitwarden]
 
-                [:!SEq :open-eagle]
-                [:!SEw :open-ghostty-folder]
-                [:!SEe :open-obsidian]
-                [:!SEr :open-telegram]
+                [:!SEq :open-krita]
+                [:!SEw :open-pureref]
+                [:!SEe :open-obs]
+                [:!SEr :open-clipstudio]
 
                 [:!SEa :open-safari]
 
@@ -669,10 +668,10 @@
                 [:!TE2 :toggle-bartender]
                 [:!TE3 :toggle-horo]
 
-                [:!TEq :open-krita]
-                [:!TEw :open-obs]
-                [:!TEe :open-pureref]
-                [:!TEr :open-clipstudio]
+                [:!TEq :open-eagle]
+                [:!TEw :open-telegram]
+                [:!TEe :open-obsidian]
+                [:!TEr :open-ghostty-folder]
 
                 ;; --- Right Hand ---
 
