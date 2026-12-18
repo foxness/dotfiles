@@ -659,6 +659,7 @@
                 [:!SEw :open-pureref]
                 [:!SEe :open-obs]
                 [:!SEr :open-clipstudio]
+                [:!SEt :open-eagle]
 
                 [:!SEa :open-safari]
 
@@ -668,10 +669,9 @@
                 [:!TE2 :toggle-bartender]
                 [:!TE3 :toggle-horo]
 
-                [:!TEq :open-eagle]
-                [:!TEw :open-telegram]
-                [:!TEe :open-obsidian]
-                [:!TEr :open-ghostty-folder]
+                [:!TEq :open-obsidian]
+                [:!TEw :open-ghostty-folder]
+                [:!TEe :open-telegram]
 
                 ;; --- Right Hand ---
 
