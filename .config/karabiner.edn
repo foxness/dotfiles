@@ -78,6 +78,20 @@
         :dota ["^com\\.valvesoftware\\.dota2$"]
         :starcraft ["^com\\.blizzard\\.starcraft2$"]
         :terraria ["^org\\.Terraria$"]
+
+        ; dots in paths should be escaped with \\
+        ; :minecraft [:paths "\\/Contents\\/Home\\/bin\\/java$"]
+        :minecraft [:paths "/Library/Application Support/ModrinthApp/meta/java_versions/.+/Contents/Home/bin/java$"]
+
+        ; yqrashawn example
+        ; https://github.com/yqrashawn/yqdotfiles/blob/master/modules/yqrashawn/home-manager/dotfiles/karabiner.edn
+        ;
+        ; :Games ["^unity\\." "^com\\.Klei\\." "^unity\\.Klei\\."
+        ;         "^org\\.Terraria"
+        ;         "\\.rimworld$"
+        ;         "Zomboid$"
+        ;         :paths
+        ;         "Library/Application Support/com\\.isaacmarovitz\\.Whisky/Libraries/Wine/bin/wine64-preloader$"]
     }
 
     :templates {
@@ -1194,7 +1208,7 @@
             :des "[Staggered] Gaming"
             :rules [
                 [:profile :RiverGaming]
-                [:condi :!sofle :!dota]
+                [:condi :!sofle :!dota :!starcraft]
 
                 [:##caps_lock :backslash]
             ]
@@ -1272,6 +1286,40 @@
             ]
         }
 
+        {
+            :des "Minecraft"
+            :rules [
+                [:profile :River :RiverGaming]
+                [:condi :minecraft]
+
+                [:!Eescape :open-activity-monitor]
+                [:!E1 :desktop-1-iss]
+                [:!E2 :desktop-2-iss]
+                [:!E3 :desktop-3-iss]
+                [:!E4 :desktop-4-iss]
+                [:!E5 :desktop-5-iss]
+
+                [:!Etab :left-desktop-iss]
+                [:!Eq :right-desktop-iss]
+                [:!Ew :open-ghostty]
+                [:!Ee :open-spotify]
+                [:!Er :open-firefox]
+                [:!Et :open-anki]
+
+                [:!Egrave_accent_and_tilde :f11]
+                [:!Ea :f1]
+                [:!Es :f2]
+                [:!Ed :f3]
+                [:!Ef :f4]
+                [:!Eg :f5]
+
+                [:!Ez :f6]
+                [:!Ex :f7]
+                [:!Ec :f8]
+                [:!Ev :f9]
+                [:!Eb :f10]
+            ]
+        }
         ;; {
         ;;     :des "Home row mods"
         ;;     :rules [
