@@ -493,6 +493,7 @@
         {
             :des "[Staggered] Graphite Angle Mod"
             :rules [
+                [:profile :River :RiverGaming]
                 [:condi :!sofle :graphite :!square-layer]
 
                 [:#SRz :#SRx]
