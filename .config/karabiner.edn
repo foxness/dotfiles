@@ -533,6 +533,7 @@
                 ;; when CMD is pressed this is standard qwerty but
                 ;; - cmd-E and cmd-H are swapped (for easy window hiding)
                 ;; - cmd-CV and cmd-SD are swapped (for easy copy pasting)
+                ;; current swap status: disabled
 
                 [:!C#TOSRq :!C#TOSRz]
                 [:!C#TOSRw :!C#TOSRr]
@@ -548,8 +549,8 @@
                 [:!C#TOSRclose_bracket :!C#TOSRequal_sign]
 
                 [:!C#TOSRa :!C#TOSRk]
-                [:!C#TOSRs :!C#TOSRv] ;; standard qwerty: [:!C#TOSRs :!C#TOSRf]
-                [:!C#TOSRd :!C#TOSRb] ;; standard qwerty: [:!C#TOSRd :!C#TOSRe]
+                [:!C#TOSRs :!C#TOSRf] ;; cmd-CV/SD swap: [:!C#TOSRs :!C#TOSRv]
+                [:!C#TOSRd :!C#TOSRe] ;; cmd-CV/SD swap: [:!C#TOSRd :!C#TOSRb]
                 [:!C#TOSRf :!C#TOSRu]
                 ;; [:!C#TOSRg :!C#TOSRg] ;; maps to itself
                 [:!C#TOSRh :!C#TOSRl] ;; standard qwerty: [:!C#TOSRh :!C#TOSRj]
@@ -561,8 +562,8 @@
 
                 [:!C#TOSRz :!C#TOSRp]
                 ;; [:!C#TOSRx :!C#TOSRx] ;; maps to itself
-                [:!C#TOSRc :!C#TOSRf] ;; standard qwerty: [:!C#TOSRc :!C#TOSRv]
-                [:!C#TOSRv :!C#TOSRe] ;; standard qwerty: [:!C#TOSRv :!C#TOSRb]
+                [:!C#TOSRc :!C#TOSRv] ;; cmd-CV/SD swap: [:!C#TOSRc :!C#TOSRf]
+                [:!C#TOSRv :!C#TOSRb] ;; cmd-CV/SD swap: [:!C#TOSRv :!C#TOSRe]
                 [:!C#TOSRb :!C#TOSRq]
                 [:!C#TOSRn :!C#TOSRa]
                 [:!C#TOSRm :!C#TOSRc]
@@ -582,11 +583,11 @@
                 [:!Ch :!Ce] ;; cmd-H -> cmd-E
 
                 ;; --- Swap cmd-CV and cmd-SD (copy paste) ---
-                [:!C#TOSRs :!C#TOSRc]
-                [:!C#TOSRd :!C#TOSRv]
-
-                [:!C#TOSRc :!C#TOSRs]
-                [:!C#TOSRv :!C#TOSRd]
+                ; [:!C#TOSRs :!C#TOSRc]
+                ; [:!C#TOSRd :!C#TOSRv]
+                ;
+                ; [:!C#TOSRc :!C#TOSRs]
+                ; [:!C#TOSRv :!C#TOSRd]
             ]
         }
 
